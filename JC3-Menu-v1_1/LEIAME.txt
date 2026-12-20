@@ -1,0 +1,15 @@
+JUST CAUSE 3 (Steam, 64 bits, DirectX 11) - Menu do Rebelde
+
+COMPILAR: suba esta pasta (com .github) num repositório e baixe o artefato "JC3Menu" em Actions. Precisa ser 64 bits (-A x64).
+INSTALAR: copie JC3Menu.asi para a pasta do jogo (onde está o JustCause3.exe), junto com o seu carregador de ASI de 64 bits.
+Use só no modo single player (não no multiplayer).
+
+USAR: F8 ou / abre e fecha. NumLock ligado.
+ Compacto (abre primeiro, o jogo continua livre): 8/2 mover | 5 ou Enter liga/desliga | 0 volta (fecha no menu principal) | + abre o expandido
+ Expandido (mouse): caixas para ligar/desligar. Tab volta ao compacto, Esc fecha.
+
+FUNÇÕES (vindas das tabelas do Cheat Engine): vida infinita, pontos de desafio 99999, munição infinita, sem recarregar, sem recuo,
+sem dispersão, nitro infinito, turbo e pontuação do wingsuit, congelar cronômetros (geral, tiro ao alvo, demolição, telhado),
+combo de demolição, desbloquear todos os mods.
+Cada função procura um trecho de código do jogo. Se a versão do jogo for diferente, ela avisa "não achado" e não faz nada.
+Se algo falhar, envie o arquivo JC3Menu.asi.log (criado ao lado do .asi).
