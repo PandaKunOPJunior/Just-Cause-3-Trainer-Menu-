@@ -1,29 +1,19 @@
-
 name: build
-
 on: [push, workflow_dispatch]
-
 jobs:
   build:
     runs-on: windows-latest
-
-    defaults:
-      run:
-        working-directory: MadMaxSpawner-HUD-fonte
-
     steps:
-      - uses: actions/checkout@v7
-        with:
-          ref: main
-
+      - uses: actions/checkout@v4
       - name: Configure
-        run: cmake -B build -A x64 "-DCMAKE_POLICY_VERSION_MINIMUM=3.5"
-
+        shell: bash
+        run: |
+          DIR=$(dirname "$(find . -name CMakeLists.txt -not -path './build/*' | head -n 1)")
+          echo "Projeto em: $DIR"
+          cmake -S "$DIR" -B build -A x64 -DCMAKE_POLICY_VERSION_MINIMUM=3.5
       - name: Compile
         run: cmake --build build --config Release
-
-      - name: Upload
-        uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v4
         with:
-          name: mm_spawner
-          path: MadMaxSpawner-HUD-fonte/build/Release/mm_spawner.asi
+          name: JC3Menu
+          path: build/Release/*.asi
